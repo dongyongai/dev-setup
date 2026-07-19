@@ -1,0 +1,4 @@
+interface:
+  display_name: "Setup Dev Environment"
+  short_description: "Configure development environments across three platforms"
+  default_prompt: "Use $setup-dev-environment to inspect and configure this development environment."
